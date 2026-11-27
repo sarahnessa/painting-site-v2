@@ -1,18 +1,15 @@
-import { Link } from "react-router-dom";
-import { APP_ROUTES } from "./routes.tsx";
+import { Link } from 'react-router-dom';
+import { APP_ROUTES } from './routes.tsx';
 
-import * as React from "react";
-import Button from "@mui/material/Button";
-import Menu from "@mui/material/Menu";
-import MenuItem from "@mui/material/MenuItem";
-import Tooltip, {
-  type TooltipProps,
-  tooltipClasses,
-} from "@mui/material/Tooltip";
-import { styled } from "@mui/material/styles";
-import Box from "@mui/material/Box";
-import Stack from "@mui/material/Stack";
-import Zoom from "@mui/material/Zoom";
+import * as React from 'react';
+import Button from '@mui/material/Button';
+import Menu from '@mui/material/Menu';
+import MenuItem from '@mui/material/MenuItem';
+import Tooltip, { type TooltipProps, tooltipClasses } from '@mui/material/Tooltip';
+import { styled } from '@mui/material/styles';
+import Box from '@mui/material/Box';
+import Stack from '@mui/material/Stack';
+import Zoom from '@mui/material/Zoom';
 
 export default function NavMenu() {
   const id = React.useId();
@@ -31,11 +28,11 @@ export default function NavMenu() {
     <Tooltip describeChild {...props} classes={{ popper: className }} />
   ))(({ theme }) => ({
     [`& .${tooltipClasses.tooltip}`]: {
-      backgroundColor: "#100b1c",
-      color: "#fcfbf6",
+      backgroundColor: '#100b1c',
+      color: '#fcfbf6',
       maxWidth: 220,
       fontSize: theme.typography.pxToRem(12),
-      border: "none",
+      border: 'none',
     },
   }));
 
@@ -62,12 +59,12 @@ export default function NavMenu() {
         onClose={handleClose}
         slotProps={{
           list: {
-            "aria-labelledby": buttonId,
+            'aria-labelledby': buttonId,
           },
         }}
       >
-        <Box sx={{ display: "flex", justifyContent: "space-between" }}>
-          <Stack direction="column" sx={{ alignItems: "flex-start" }}>
+        <Box sx={{ display: 'flex', justifyContent: 'space-between' }}>
+          <Stack direction="column" sx={{ alignItems: 'flex-start' }}>
             <HtmlTooltip
               describeChild
               title="Work in progress"
@@ -84,8 +81,8 @@ export default function NavMenu() {
             </HtmlTooltip>
           </Stack>
         </Box>
-        <Box sx={{ display: "flex", justifyContent: "space-between" }}>
-          <Stack direction="column" sx={{ alignItems: "flex-start" }}>
+        <Box sx={{ display: 'flex', justifyContent: 'space-between' }}>
+          <Stack direction="column" sx={{ alignItems: 'flex-start' }}>
             <HtmlTooltip
               describeChild
               title="Work in progress"
@@ -102,8 +99,8 @@ export default function NavMenu() {
             </HtmlTooltip>
           </Stack>
         </Box>
-        <Box sx={{ display: "flex", justifyContent: "space-between" }}>
-          <Stack direction="column" sx={{ alignItems: "flex-start" }}>
+        <Box sx={{ display: 'flex', justifyContent: 'space-between' }}>
+          <Stack direction="column" sx={{ alignItems: 'flex-start' }}>
             <HtmlTooltip
               describeChild
               title="Work in progress"

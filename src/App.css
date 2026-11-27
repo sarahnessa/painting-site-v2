@@ -14,7 +14,6 @@
   align-self: flex-start;
   gap: 20px;
   margin: 25px 40px;
-
 }
 
 #main-nav button {
@@ -35,12 +34,14 @@
   flex-direction: column;
   width: 100%;
   align-self: flex-start;
-  align-content: flex-start; 
+  align-content: flex-start;
   align-items: flex-start;
   gap: 20px;
 }
 
-#avatar, #main-headline h1, #main-headline #about-me {
+#avatar,
+#main-headline h1,
+#main-headline #about-me {
   position: relative;
   text-align: left !important;
 }
@@ -111,7 +112,7 @@
   font-size: 16px !important;
 }
 
-#contact-form [data-slot="input"] {
+#contact-form [data-slot='input'] {
   margin-top: -20px !important;
 }
 

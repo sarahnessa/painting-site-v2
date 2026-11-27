@@ -1,0 +1,28 @@
+# Build & Coverage Outputs
+dist
+dist-ssr
+coverage
+
+# Dependencies & Lockfiles
+node_modules
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+src/components/ui/
+
+# Git Hooks
+.husky
+
+# Environment & Local Configs
+.env
+.env.*
+!.env.example
+.vscode/
+
+# Generated UI Components (optional: keeps shadcn/ui files untouched)
+src/components/ui
+
+# Static Assets & Logs
+public
+*.log
+.DS_Store
