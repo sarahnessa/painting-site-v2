@@ -19,7 +19,7 @@ src/components/ui/
 !.env.example
 .vscode/
 
-# Generated UI Components (optional: keeps shadcn/ui files untouched)
+# Generated UI Components
 src/components/ui
 
 # Static Assets & Logs
