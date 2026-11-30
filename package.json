@@ -36,7 +36,6 @@
     "bootstrap": "^5.3.8",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "fsevents": "^2.3.3",
     "lucide-react": "^1.28.0",
     "node-gyp": "^13.0.1",
     "react": "^19.2.8",
