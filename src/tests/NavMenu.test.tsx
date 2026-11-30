@@ -2,8 +2,8 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { describe, it, expect } from 'vitest';
-import NavMenu from './NavMenu';
-import { APP_ROUTES } from './routes';
+import NavMenu from '../NavMenu';
+import { APP_ROUTES } from '../routes';
 
 describe('NavMenu Component', () => {
   const renderNavMenu = () =>

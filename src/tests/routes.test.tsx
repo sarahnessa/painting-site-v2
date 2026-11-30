@@ -1,9 +1,9 @@
 import { render, screen } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { describe, it, expect, vi } from 'vitest';
-import { APP_ROUTES } from './routes';
-import { App } from './App';
-import { Contact } from './Contact';
+import { APP_ROUTES } from '../routes';
+import { App } from '../App';
+import { Contact } from '../Contact';
 
 vi.mock('./Modal', () => ({
   Modal: () => null,

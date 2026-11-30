@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
-import { App } from './App';
+import { App } from '../App';
 
 // Mock child components to test App in isolation
 vi.mock('./Modal', () => ({

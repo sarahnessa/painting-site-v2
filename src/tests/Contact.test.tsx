@@ -2,7 +2,7 @@ import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import emailjs from '@emailjs/browser';
-import { Contact } from './Contact';
+import { Contact } from '../Contact';
 
 vi.mock('@emailjs/browser', () => ({
   default: {
